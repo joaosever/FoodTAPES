@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FoodTAPES</title>
+<meta name="description" content="FoodTAPES: the Temporal, Affective, Perceptual, and Emotional Scale for Food video responses.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e95e53'/%3E%3Ccircle cx='9' cy='16' r='3' fill='%23ffffff'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23ffffff'/%3E%3Ccircle cx='23' cy='16' r='3' fill='%23ffffff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Poppins:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav class="nav" aria-label="Sections">
+      <div class="brand-group" aria-label="Project logos">
+        <a class="brand" href="https://relisheu.org/" target="_blank" rel="noopener" aria-label="RELISH project website">
+          <img src="images/relish-logo.png" alt="RELISH" width="632" height="321">
+        </a>
+
+        <img class="top-logo eu-logo" src="images/eu_logo.jpg" alt="European Union logo">
+
+        <img class="top-logo hci-logo" src="images/hci-logo.png" alt="HCI logo">
+      </div>
+      <a href="#items">Items</a>
+      <a href="#try">Try it</a>
+      <a href="#making">Making of</a>
+      <a href="#use">Use it</a>
+    </nav>
+    <div class="hero-body">
+      <p class="eyebrow">A RELISH project · 21 items</p>
+      <h1 class="title">
+        <span class="name">FoodTAPES</span><span class="sr-only">: </span>
+        <span class="full">the <b>T</b>emporal, <b>A</b>ffective, <b>P</b>erceptual, and <b>E</b>motional <b>S</b>cale for <b>Food</b> video responses</span>
+      </h1>
+      <p class="byline">by João Severino</p>
+      <p class="lede"><span class="fill">FoodTAPES is a multimodal scale that encompasses all components of the eating 
+        experience whilst setting the stage for an ecologically valid video-viewing approach. This scale combines the standard affective items commonly found in HFI research (e.g., arousal, valence, and familiarity) with the emotional and perceptual judgement items commonly found in 
+        ED research (e.g., disgust, fear, and perceived healthiness). Additionally, through our expert-based approach,
+        we added and fixed items fine-tuned for eating behaviour assessement and constructed novelty items that tackle video-specific parameters
+        such as sound. Thus creating a reliable, content an construct-validated scale that allows future researchers
+        to better investigate the tasty intricacies of the eating experience.</span></p>
+      <div class="actions">
+        <a class="btn" href="#try">Try the questionnaire</a>
+        <a class="btn ghost" href="#items">Read the items</a>
+        <a class="btn" href="#use">Use the scale</a>
+        <a class="btn ghost" href="#making">See how we cooked FoodTAPES</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="band alt" id="measures">
+    <div class="wrap">
+      <p class="eyebrow">Constructs</p>
+      <h2>What does it measure?</h2>
+      <p class="intro">The scale has two parts. Part 1 describes the viewer before the session starts. Part 2 captures their response to each video, from how they judge the food to what they feel while watching.</p>
+      <ul class="dims">
+        <li class="dim"><h3>Current state</h3><p>Hunger, thirst, sleepiness and happiness, asked once before the videos start. You can use these items to assess if the initial states were a significant confounding factor.</p><span class="codes">P1–P4</span></li>
+        <li class="dim"><h3>Familiarity and Previous consumption</h3><p>Whether the viewer recognises the food, and whether they have eaten it before. Useful to detect food neophobia effects.</p><span class="codes">V1–V2</span></li>
+        <li class="dim"><h3>Perceptual judgements</h3><p> Perceived healthiness, caloric content, colour, and level of processing. These items can be used to differentiate disordered eating patterns, 
+        categorize the food items in your study, and assess how these concepts affect participant reportings. </p><span class="codes">V3–V5, V16</span></li>
+        <li class="dim"><h3>Basic affective responses to food</h3><p>How arousing and how pleasant the food was perceived to be. Core concepts in HFI research.</p><span class="codes">V6–V7</span></li>
+        <li class="dim"><h3>Affective responses to sound</h3><p> Specific for video-format research, sound-specific arousal and valence 
+        are also affected by food texture, eating modality, and the environment. This boosts the ecological validity of your study by enhancing sensorial aspects.</p><span class="codes">V8–V9</span></li>
+        <li class="dim"><h3>Emotional responses</h3><p>Satisfaction, fear, guilt, shame, anger and disgust caused by the video. The main positive and negative emotions associated with the eating experience, 
+          also capable of descriminating eating behaviours. </p><span class="codes">V10–V15</span></li>
+        <li class="dim"><h3>Desire to eat</h3><p>How much the viewer would like to eat the food they saw. Useful for food engineering and comercial-focused hedonic studies.</p><span class="codes">V17</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" id="items">
+    <div class="wrap">
+      <p class="eyebrow">Full wording</p>
+      <h2>The items</h2>
+      <p class="intro">Items range from multiple choice questions to visual analogue scales where the participants uses a slider to match their video perception.</p>
+
+      <h3 class="part">Part 1 · Before the videos <span class="count">4 items</span></h3>
+      <p class="part-note">Shown once, before the first video.</p>
+      <ul class="rows" id="list-pre"></ul>
+
+      <h3 class="part">Part 2 · After each video <span class="count">17 items</span></h3>
+      <p class="part-note">Shown after every video.</p>
+      <ul class="rows" id="list-post"></ul>
+    </div>
+  </section>
+
+  <section class="band alt" id="try">
+    <div class="wrap">
+      <p class="eyebrow">Participant view</p>
+      <h2>Try it</h2>
+      <p class="intro">Answer the questionnaire the way a participant would: four questions first, then an example video, then the questions about the video.</p>
+
+      <div class="panel" id="demo-top">
+        <ol class="steps" id="steps" aria-label="Progress">
+          <li data-step="pre" aria-current="step"><span class="n">1</span>Before the video</li>
+          <li data-step="video"><span class="n">2</span>Video</li>
+          <li data-step="post"><span class="n">3</span>After the video</li>
+        </ol>
+        <div class="prog"><span id="count"></span><button class="link-btn" id="restart" type="button">Start again</button></div>
+        <div class="meter" aria-hidden="true"><i id="fill"></i></div>
+
+        <div class="step" id="step-pre" tabindex="-1">
+          <div class="step-head"><h3>How are you right now?</h3><p>Part 1. In a study, these four questions come once, before the first video.</p></div>
+          <div class="items" id="demo-pre"></div>
+          <div class="step-actions"><button class="btn" id="next-pre" type="button" disabled>Continue to the video</button><span class="hint" id="hint-pre"></span></div>
+        </div>
+
+        <div class="step" id="step-video" tabindex="-1" hidden>
+          <div class="step-head"><h3>Example video</h3><p>In a study, each food video plays here. The questions about it follow.</p></div>
+          <div class="video-wrap">
+            <!-- The example video file goes in the videos folder and must be named example_food_tapes.mp4 -->
+            <video id="demo-video" controls playsinline preload="metadata" src="videos/example_food_tapes.mp4">Your browser cannot play this video.</video>
+            <p class="video-msg" id="video-msg" hidden>The example video could not be loaded. You can skip it in this demo.</p>
+          </div>
+          <div class="step-actions">
+            <button class="btn" id="next-video" type="button" disabled>Continue to the questions</button>
+            <button class="link-btn" id="skip-video" type="button">Skip the video</button>
+            <span class="hint" id="hint-video"></span>
+          </div>
+        </div>
+
+        <div class="step" id="step-post" tabindex="-1" hidden>
+          <div class="step-head"><h3>About the video you just watched</h3><p>Part 2. In a study, these 17 questions follow every video.</p></div>
+          <div class="items" id="demo-post"></div>
+          <div class="step-actions"><button class="btn" id="finish" type="button" disabled>Finish</button><span class="hint" id="hint-post"></span></div>
+        </div>
+
+        <div class="step" id="step-done" tabindex="-1" hidden>
+          <div class="done-box">
+            <h3>That is the end of the demo</h3>
+            <p>In a real study, you would loop steps 2 and 3 for every video the participant would watch.</p>
+            <button class="btn" id="again" type="button">Try it again</button>
+          </div>
+        </div>
+      </div>
+      <p class="demo-note">This is a demo. Answers stay in your browser and are not saved or sent anywhere.</p>
+    </div>
+  </section>
+
+  <section class="band" id="making">
+    <div class="wrap">
+      <p class="eyebrow">Development</p>
+      <h2>Making of</h2>
+      <p class="intro">Our three-step recipe for the confection of FoodTAPES</p>
+      <div class="cols">
+        <div>
+          <h3>Item generation</h3>
+          <p><span class="fill"> We used the deductive method of literature review, as the scales used
+          were extensively validated.</span></p>
+          <ul>
+            <li>
+              For the emotional portion, we picked our original ingredients from Hay and Katsikitis, 2014 and Foroughi et al, 2020.
+            </li>
+            <li>
+              For the affective portion, we picked our original ingredients from Toet et al., 2019; Blechert et al., 2014; and Dan-Glauser and Scherer, 2011.
+            </li>
+            <li>
+              For the perceptual judgement and physiological assessment portion, we picked our original ingredients from Toet et al., 2019.
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3>Theoretical analysis</h3>
+          <p><span class="fill">To prove content validity, we conducted the following two-batched, expert-based process:</span></p>
+          <div class="process">
+            <section>
+              <h4>Experts <img class="process-img" src="images/experts-icon.png" alt=""></h4>
+              <p>Five domain experts, four women, participated across two batches. The first batch included a clinical nutritionist, an HCI researcher, and a clinical psychologist. The second batch consisted of two clinical psychologists. All experts except the HCI researcher had professional experience with populations affected by disordered eating.</p>
+            </section>
+            <section>
+              <h4>Method <img class="process-img" src="images/method-icon.png" alt=""></h4>
+              <p>Expert feedback was collected through semi-structured, remote, individual interviews lasting approximately one hour. Individual interviews were used to minimise inter-expert influence and dominance bias. Experts discussed factors, triggers, and circumstances associated with eating disorders, with particular focus on video-specific elements.</p>
+              <p>Experts then rated the clarity and relevance of FoodTAPES items using a three-point scale with optional open comments where experts could suggest new items or call for removal/alteration of current ones. Low clarity scores were addressed through item rewording, while items below predefined relevance thresholds were removed. Inspired by Kelly and Gilbert, 2016; content validity was established by combining expert ratings of clarity and relevance with qualitative feedback.</p>
+            </section>
+          </div>
+        </div>
+        <div>
+          <h3>Psychometric analysis</h3>
+          <p><span class="fill">To prove construct validity and scale reliability, we conducted the following user-based online survey:</span></p>
+          <div class="process">
+            <section>
+              <h4>Procedure<img class="process-img" src="images/procedure-icon.png" alt=""></h4>
+              <p>We gathered 320 participants who responded online to the FoodTAPES scale
+              using our initial dataset through the Prolific© platform (participants were awarded at a fair rate of 6£/hour);
+              we tested the scale for internal consistency using Cronbach’s alpha, conducted Exploratory factor analysis
+              (EFA) with varimax rotation, computed mean inter-item and item-total correlations to overall prove scale reliability.</p>
+            </section>
+            <section>
+              <h4>Main results<img class="process-img" src="images/main-results-icon.png" alt=""></h4>
+              <ul>
+                <li>
+                  EFA analysis supported a two-factor structure: negative aspect (fear, shame, guilt, anger, and disgust)
+                  and appetitive/desire response (arousals, valences, fulfillment, and desire-to-eat), with perceived healthi
+                  ness as a single-item perceptual descriptor.
+                </li>
+                <li>
+                  Substantial overlap was observed, particularly for the negative affect items.
+                </li>
+                <li>
+                  FoodTAPES retained all items after psychometric pruning; nevertheless, items
+                  must be interpreted with caution and a reduced scoring plan.
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+          <div class="thesis-download">
+            <h3>Want to see the full cooking process?</h3>
+            <p>Click below to download the full MSc thesis describing the development, validation, and usage of FoodTAPES in a user study.</p>
+            <a class="btn" href="downloads/Joao_Severino_MSc_thesis.pdf" download>Download the MSc thesis</a>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="use">
+    <div class="wrap">
+      <p class="eyebrow">Materials</p>
+      <h2>Use the scale</h2>
+      <div class="cols">
+        <div>
+          <h3>Procedure</h3>
+          <ol>
+            <li>Show Part 1 once, before the first video.</li>
+            <li>Play a video.</li>
+            <li>Show Part 2 after the video.</li>
+            <li>Repeat steps 2 and 3 for every video in the set.</li>
+          </ol>
+        </div>
+        <div>
+          <h3>Qualtrics survey file</h3>
+          <p> We cooked you this Qualtrics template! In Qualtrics, choose Create a new project, then Survey, then Import this QSF file. You can then insert your videos and copy/loop the blocks as needed.</p>
+          <a class="btn" href="downloads/FoodTAPES.qsf" download>Download FoodTAPES.qsf</a>
+          <p class="small">Import the file straight into Qualtrics. Editing it in a text editor can break it. Bon appétit! </p>
+        </div>
+       <div>
+          <h3>Cite and contact</h3>
+          <p>If you use FoodTAPES in a study, thesis, report, or publication, please cite the MSc thesis below until a peer-reviewed paper is available:</p>
+          <p class="small cite-box">
+            Severino, J. L. V. L. (2026). <em>FoodTAPES: The Temporal, Affective, Perceptual, and Emotional Scale for Food video responses</em>. MSc thesis.
+          </p>
+          <p class="small">A peer-reviewed citation will be added here once available.</p>
+          <p class="small">Questions? Write to <a href="mailto:siuloaoj7@gmail.com">siuloaoj7@gmail.com</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="funding">
+        <img src="images/eu-funding.png" width="657" height="291" alt="Funded by the European Union. Grant Agreement (2025–2027): 101177427 – RELISH – HORIZON-CL2-2024-HERITAGE-01">
+        <p>Views and opinions expressed are those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Executive Agency. Neither the European Union nor the granting authority can be held responsible for them.</p>
+      </div>
+      <div class="partners">
+        <img class="iti" src="images/iti-logo.png" width="924" height="432" alt="Interactive Technologies Institute">
+        <img class="hci" src="images/hci-logo.png" width="169" height="271" alt="HCI logo">
+      </div>
+    </div>
+    <p class="foot-copy">RELISH: Reframing European gastronomy Legacy through Innovation, Sustainability and Heritage · <a href="https://relisheu.org/" target="_blank" rel="noopener">relisheu.org</a> · Copyright © 2026 RELISH</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
